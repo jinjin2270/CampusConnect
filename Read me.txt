@@ -1,0 +1,39 @@
+CAMPUSCONNECT - STUDENT CLUB AND EVENT MANAGEMENT SYSTEM
+
+GitHub Repository: 
+
+1. SYSTEM REQUIREMENTS
+
+XAMPP (Apache, MySQL, PHP 8.x)
+Web Browser (Chrome, Firefox, Edge)
+Code Editor (VS Code recommended)
+
+2. INSTALLATION AND SETUP
+
+Install XAMPP and start Apache and MySQL from the XAMPP Control Panel.
+Copy the 'campus_connect' project folder into your XAMPP htdocs directory Example: C:\xampp\htdocs\campus_connect
+Open phpMyAdmin
+Create a new database named: campus_connect_db
+Click the 'Import' tab and upload the file: campus_connect_db.sql
+Enable PHP GD extension for QR code generation:
+   Open XAMPP Control Panel -> Apache -> Config -> PHP (php.ini)
+   Find ';extension=gd' and remove the semicolon: 'extension=gd'
+   Save the file and restart Apache.
+
+
+3. HOW TO RUN THE APPLICATION
+Open your browser and run on localhost
+
+
+5. KEY FEATURES
+
+Secure login/registration with password hashing (password_hash) and PDO.
+Role-based dashboards (Admin / Officer / Student).
+Club browsing, search/filter, join request, officer approval, leave club.
+One-student-one-club business rule enforced in PHP backend.
+Event creation with local image upload.
+Event registration with unique QR code generation (phpqrcode).
+Officer QR code attendance scanning (html5-qrcode).
+Student participation history, points, and badges.
+Admin analytics dashboard + CSV export.
+Responsive Bootstrap 5 UI.
